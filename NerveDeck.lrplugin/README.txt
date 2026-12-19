@@ -1,7 +1,7 @@
 NerveDeck for Lightroom Classic
 ==============================
 
-Lets the NerveDeck app (https://nervedeck.harshalkudale.com) control Lightroom Classic 10 or newer
+Lets the NerveDeck app (https://github.com/NerveDeck/nervedeck) control Lightroom Classic 10 or newer
 through the Lightroom Classic SDK: Develop sliders on its dial with live values, modules, photos,
 flags, ratings, colour labels, rotate, copy / paste settings, auto tone, before / after and undo.
 

@@ -13,5 +13,5 @@ The NerveDeck plug-in for Lightroom Classic:
 - **stores only** the allowed pairing token and the two port numbers, in this plug-in's Lightroom
   preferences. **File ▸ Plug-in Manager ▸ NerveDeck ▸ Forget NerveDeck** removes the token.
 
-For NerveDeck itself see the [NerveDeck privacy policy](https://nervedeck.harshalkudale.com/legal/privacy).
-Questions: support@harshalkudale.com.
+For NerveDeck itself see the [NerveDeck privacy policy](https://github.com/NerveDeck/nervedeck/blob/master/app/src/legal/privacy.md).
+Questions: open an issue at https://github.com/NerveDeck/nervedeck-lightroom-companion/issues.
