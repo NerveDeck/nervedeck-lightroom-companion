@@ -1,7 +1,7 @@
 # NerveDeck plug-in for Lightroom Classic
 
 A Lightroom Classic plug-in (`NerveDeck.lrplugin`) that lets the
-[NerveDeck](https://nervedeck.harshalkudale.com) **Lightroom Classic** plugin control Lightroom
+[NerveDeck](https://github.com/NerveDeck/nervedeck) **Lightroom Classic** plugin control Lightroom
 through the Lightroom Classic SDK, instead of sending keyboard shortcuts. Turn a dial to move any
 Develop slider and see its value on the tile; press keys to switch modules, step through photos,
 flag, rate, label, rotate, copy / paste settings, auto tone and undo.
@@ -87,3 +87,9 @@ It talks only to NerveDeck on your own computer and collects nothing: see [PRIVA
 See [CONTRIBUTING.md](CONTRIBUTING.md). The plugin it talks to is
 [`lightroom-classic`](https://github.com/NerveDeck/nervedeck-plugins/tree/master/lightroom-classic)
 in nervedeck-plugins.
+
+## License
+
+GNU AGPL 3.0 or later, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) (versions released before were MIT).
+Contributions go under the [CLA](https://github.com/NerveDeck/.github/blob/master/CLA.md). "NerveDeck" is a
+trademark, see [TRADEMARKS](https://github.com/NerveDeck/.github/blob/master/TRADEMARKS.md).
