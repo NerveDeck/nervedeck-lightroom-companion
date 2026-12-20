@@ -26,10 +26,10 @@ jobs:
       version: ${{ steps.version.outputs.version }}
       published: ${{ steps.tag.outputs.published }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: version
         run: echo "version=$(python3 tools/build.py --version)" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: nervedeck-lightroom-companion
           path: dist

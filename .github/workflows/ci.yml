@@ -24,7 +24,7 @@ jobs:
   lua:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Lua 5.1 (Lightroom's) and LuaJIT
         run: sudo apt-get update -q && sudo apt-get install -yq lua5.1 luajit
       - name: Syntax
@@ -35,7 +35,7 @@ jobs:
         run: luajit tests/run.lua
       - name: Build the zip
         run: python3 tools/build.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: nervedeck-lightroom-companion
           path: dist/NerveDeck.lrplugin.zip
@@ -45,15 +45,15 @@ jobs:
     needs: lua
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The NerveDeck lightroom-classic plugin, built from source, so the test drives the real thing.
       # (It ships for Windows and macOS; its link code is the same on Linux.)
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: NerveDeck/nervedeck-plugins
           ref: ${{ inputs.plugins_ref || 'master' }}
           path: nervedeck-plugins
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: NerveDeck/nervedeck-sdk
           path: nervedeck-sdk
