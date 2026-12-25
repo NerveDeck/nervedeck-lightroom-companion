@@ -43,7 +43,7 @@ test('a new token asks the user, then pairs', function()
   eq(out[3][1], 'E'); eq(out[3][2], 'paired')
   s:handle('3\thello\t' .. TOKEN)
   local r = find(out, 'R', '3')
-  eq(r[3], 'ok'); eq(r[4], '1.0.0', 'plug-in version'); eq(r[5], '15.1', 'Lightroom version'); eq(r[6], '1', 'protocol')
+  eq(r[3], 'ok'); eq(r[4], '1.0.1', 'plug-in version'); eq(r[5], '15.1', 'Lightroom version'); eq(r[6], '1', 'protocol')
 end)
 
 test('a refused token is refused until Lightroom restarts', function()

@@ -1,3 +1,8 @@
+## 1.0.1
+
+- The plug-in is now licensed under AGPL-3.0-or-later.
+- The bundled README links to NerveDeck on GitHub.
+
 ## 1.0.0
 
 - First release: Develop settings (get, set, nudge by a step or by Lightroom's own increments,
