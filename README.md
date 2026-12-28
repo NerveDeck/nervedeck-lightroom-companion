@@ -1,5 +1,13 @@
 # NerveDeck plug-in for Lightroom Classic
 
+[![Release build](https://github.com/NerveDeck/nervedeck-lightroom-companion/actions/workflows/release.yml/badge.svg)](https://github.com/NerveDeck/nervedeck-lightroom-companion/actions/workflows/release.yml)
+[![Release](https://img.shields.io/github/v/release/NerveDeck/nervedeck-lightroom-companion?display_name=tag)](https://github.com/NerveDeck/nervedeck-lightroom-companion/releases)
+[![Downloads](https://img.shields.io/github/downloads/NerveDeck/nervedeck-lightroom-companion/total)](https://github.com/NerveDeck/nervedeck-lightroom-companion/releases)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/NerveDeck/nervedeck-lightroom-companion?style=flat)](https://github.com/NerveDeck/nervedeck-lightroom-companion/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 A Lightroom Classic plug-in (`NerveDeck.lrplugin`) that lets the
 [NerveDeck](https://github.com/NerveDeck/nervedeck) **Lightroom Classic** plugin control Lightroom
 through the Lightroom Classic SDK, instead of sending keyboard shortcuts. Turn a dial to move any
@@ -87,13 +95,6 @@ It talks only to NerveDeck on your own computer and collects nothing: see [PRIVA
 See [CONTRIBUTING.md](CONTRIBUTING.md). The plugin it talks to is
 [`lightroom-classic`](https://github.com/NerveDeck/nervedeck-plugins/tree/master/lightroom-classic)
 in nervedeck-plugins.
-
-## Support
-
-If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 ## License
 
